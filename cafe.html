@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <title>My Own Cafe</title>
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+<h1> My Own Cafe</h1>
+
+<h2>About Us</h2>
+<p>My Own Cafe is a cozy little place in Jaipur where you can relax with a cup of fresh chai or coffee. We use simple ingredients and make everything fresh. Come in, find your own peace, and enjoy the moment.</p>
+
+<h2>Menu</h2>
+<ul>
+<li>Masala Chai: ₹25</li>
+<li>Hot Coffee: ₹45</li>
+<li>Cold Coffee: ₹55</li>
+<li>Sandwich: ₹60</li>
+<li>desi setting: ₹50</li>
+</ul>
+
+<h2>How to Order</h2>
+<ol>
+  <li>Choose your drink</li>
+  <li>Pay at the counter</li>
+  <li>Collect your order</li>
+</ol>
+
+<a href="profile.html" target="_blank" rel="noopener noreferrer">GO TO WEBSITE</a><br>
+
+
+<img src="coffee.jpeg" alt="A cup of hot coffee" width="300">
+
+<h2>Order Form</h2>
+
+<form method="post" action="process.php">
+<label for="name">Name:</label>
+<input type="text" name="name" id="name" placeholder="Your Name" required><br>
+
+<label for="email">Email:</label>
+<input type="email" name="email" id="email" placeholder="Your Email" required><br>
+<label for="drink">Drink:</label>
+<select name="drink" id="drink" required>
+  <option value="">-- Choose a drink --</option>
+  <option value="latte">Latte</option>
+  <option value="espresso">Espresso</option>
+</select>
+
+<p>Size:</p>
+
+<input type="radio" name="size" id="small" value="small" required>
+<label for="small">Small</label><br>
+
+<input type="radio" name="size" id="medium" value="medium" >
+<label for="medium">Medium</label><br>
+
+<input type="radio" name="size" id="large" value="large">
+<label for="large">Large</label><br>
+
+<p>Extras:</p>
+
+<input type="checkbox" name="extras[]" id="sugar" value="extra-sugar">
+<label for="sugar">Extra sugar</label><br>
+<input type="checkbox" name="extras[]" id="ice" value="extra-ice">
+<label for="ice">Extra ice</label><br><br>
+
+<label for="instructions">Special Instructions:</label><br>
+<textarea name="instructions" id="instructions" rows="4" cols="40" placeholder="Any special requests?"></textarea>
+
+<br>
+    <button type="submit">Send</button>
+</form>
+
+</body>
+
+</html>
