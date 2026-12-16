@@ -8,6 +8,7 @@ $orders = $stmt->fetchAll(PDO::FETCH_ASSOC);
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>All Orders</title>
 </head>
 <body>
@@ -18,7 +19,7 @@ $orders = $stmt->fetchAll(PDO::FETCH_ASSOC);
         <strong>#<?php echo $order["id"]; ?></strong>
         <?php echo htmlspecialchars($order["name"]); ?>
         <?php echo htmlspecialchars($order["email"]); ?><br>
-        Drink: <?php echo htmlspecialchars(ucfirst($order["drink"])); ?>,
+        Drink: <?php echo htmlspecialchars(ucwords(str_replace("-", " ", $order["drink"]))); ?>,
         Size: <?php echo htmlspecialchars(ucfirst($order["size"])); ?><br>
         Extras: <?php echo htmlspecialchars($order["extras"]); ?><br>
         Instructions: <?php echo htmlspecialchars($order["instructions"]); ?><br>

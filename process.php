@@ -45,7 +45,7 @@ $stmt->execute([$name, $email, $drink, $size, $extrasText, $instructions]);
 
 echo "<h1>Thanks for the order, " . htmlspecialchars($name) . "!</h1>";
 echo "Email: " . htmlspecialchars($email) . "<br>";
-echo "Drink: " . htmlspecialchars(ucfirst($drink)) . "<br>";
+echo "Drink: " . htmlspecialchars(ucwords(str_replace("-", " ", $drink))) . "<br>";
 echo "Size: " . htmlspecialchars(ucfirst($size)) . "<br>";
 echo "Extras: " . htmlspecialchars($extrasText) . "<br>";
 echo "Instructions: " . htmlspecialchars($instructions) . "<br>";
