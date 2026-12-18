@@ -7,6 +7,7 @@
   <title>My Own Cafe</title>
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
@@ -14,6 +15,8 @@
 
 
   <h1>My Own Cafe</h1>
+
+
 
   <h2>About Us</h2>
   <p>My Own Cafe is a cozy little place in Jaipur where you can relax with a cup of fresh chai or coffee. We use simple
@@ -33,63 +36,68 @@
     <li>Collect your order</li>
   </ol>
 
-  <a href="profile.html" target="_blank" rel="noopener noreferrer">View my profile page</a><br>
+
+  <section class="order-section">
+
+    <h2>Order Form</h2>
+
+    <form method="post" action="process.php">
+      <label for="name">Name:</label>
+      <input type="text" name="name" id="name" placeholder="Your Name" required><br>
+
+      <label for="email">Email:</label>
+      <input type="email" name="email" id="email" placeholder="Your Email" required><br>
+      <label for="drink">Drink:</label>
 
 
-  <img src="coffee.jpeg" alt="A cup of hot coffee" width="300">
+      <select name="drink" id="drink" required>
+        <option value="">-- Choose a drink --</option>
+        <option value="masala-chai">Masala Chai</option>
+        <option value="hot-coffee">Hot Coffee</option>
+        <option value="cold-coffee">Cold Coffee</option>
 
-  <h2>Order Form</h2>
+      </select>
 
-  <form method="post" action="process.php">
-    <label for="name">Name:</label>
-    <input type="text" name="name" id="name" placeholder="Your Name" required><br>
+      <fieldset>
 
-    <label for="email">Email:</label>
-    <input type="email" name="email" id="email" placeholder="Your Email" required><br>
-    <label for="drink">Drink:</label>
+        <legend>Size</legend>
+
+        <input type="radio" name="size" id="small" value="small" required>
+        <label for="small">Small</label><br>
+
+        <input type="radio" name="size" id="medium" value="medium">
+        <label for="medium">Medium</label><br>
+
+        <input type="radio" name="size" id="large" value="large">
+        <label for="large">Large</label><br>
+
+      </fieldset>
+
+      <fieldset>
+
+        <legend>Extras</legend>
+
+        <input type="checkbox" name="extras[]" id="sugar" value="extra-sugar">
+        <label for="sugar">Extra sugar</label><br>
+        <input type="checkbox" name="extras[]" id="ice" value="extra-ice">
+        <label for="ice">Extra ice</label>
+
+      </fieldset>
+
+      <label for="instructions">Special Instructions:</label><br>
+      <textarea name="instructions" id="instructions" rows="4" cols="40" placeholder="Any special requests?"></textarea>
+
+      <br>
+      <button type="submit">Send</button>
+    </form>
 
 
-    <select name="drink" id="drink" required>
-      <option value="">-- Choose a drink --</option>
-      <option value="masala-chai">Masala Chai</option>
-      <option value="hot-coffee">Hot Coffee</option>
-      <option value="cold-coffee">Cold Coffee</option>
 
-    </select>
-
-    <fieldset>
-
-      <legend>Size</legend>
-
-      <input type="radio" name="size" id="small" value="small" required>
-      <label for="small">Small</label><br>
-
-      <input type="radio" name="size" id="medium" value="medium">
-      <label for="medium">Medium</label><br>
-
-      <input type="radio" name="size" id="large" value="large">
-      <label for="large">Large</label><br>
-
-    </fieldset>
-
-    <fieldset>
-
-      <legend>Extras</legend>
-
-      <input type="checkbox" name="extras[]" id="sugar" value="extra-sugar">
-      <label for="sugar">Extra sugar</label><br>
-      <input type="checkbox" name="extras[]" id="ice" value="extra-ice">
-      <label for="ice">Extra ice</label>
-
-    </fieldset>
-
-    <label for="instructions">Special Instructions:</label><br>
-    <textarea name="instructions" id="instructions" rows="4" cols="40" placeholder="Any special requests?"></textarea>
-
-    <br>
-    <button type="submit">Send</button>
-  </form>
+  </section>
 
 </body>
+<footer>
+  <a href="profile.html">View my profile page</a>
+</footer>
 
 </html>
