@@ -18,3 +18,77 @@ h2 {
     border-bottom: 2px solid #d9b99b;
     padding-bottom: 4px;
 }
+
+form > label {
+    display: block;
+}
+
+input[type="text"],
+input[type="email"],
+select,
+textarea {
+    width: 100%;
+    padding: 8px;
+    margin: 4px 0 14px;
+    border: 1px solid #8f7a64;
+    border-radius: 6px;
+    box-sizing: border-box;
+}
+
+fieldset {
+    max-width: 360px;
+    margin: 0 0 14px;
+    border: 1px solid #8f7a64;
+    border-radius: 8px;
+}
+
+legend {
+    font-weight: bold;
+    color: #6f4e37;
+}
+
+button {
+    background-color: #6f4e37;
+    color: #ffffff;
+    padding: 10px 26px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #4e3626;
+}
+
+footer {
+    margin-top: 30px;
+    padding-top: 12px;
+    border-top: 1px solid #d9b99b;
+    text-align: center;
+    font-size: 14px;
+}
+
+.order-section {
+    background-image: url("cafe-bg.jpg");
+    background-size: cover;
+    background-position: right center;
+    padding: 40px;
+    border-radius: 12px;
+}
+
+.order-section form {
+    max-width: 400px;
+    background-color: rgba(253, 246, 236, 0.80);
+    padding: 12px 28px 28px;
+    border-radius: 0 0 12px 12px;
+}
+
+.order-section h2 {
+    background-color: rgba(253, 246, 236, 0.80);
+    max-width: 400px;
+    margin: 0;
+    padding: 16px 28px 6px;
+    border-radius: 12px 12px 0 0;
+    border-bottom: none;
+}
