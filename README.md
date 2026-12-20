@@ -2,6 +2,16 @@
 
 A simple cafe ordering web app built with **PHP and MySQL**. Customers fill in an order form, the order is saved in a database, and staff can view all orders on a separate page.
 
+
+## Screenshots
+
+### Order form
+![Order form with photo background](screenshots/cafe-form.png)
+
+### Orders page
+![Table of saved orders](screenshots/orders-table.png)
+
+
 ## Features
 - Order form with name, email, drink, size, extras and special instructions
 - Server-side handling of form data with PHP (`POST`)
