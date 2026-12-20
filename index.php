@@ -1,1 +1,3 @@
-<?php echo "Hello, I am becoming a developer!"; ?>
+<?php
+header("Location: cafe.html");
+exit;
