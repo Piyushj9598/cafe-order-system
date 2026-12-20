@@ -92,3 +92,33 @@ footer {
     border-radius: 12px 12px 0 0;
     border-bottom: none;
 }
+
+.table-wrap {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #ffffff;
+}
+
+th,
+td {
+    padding: 10px;
+    border: 1px solid #d9b99b;
+    text-align: left;
+}
+
+th {
+    background-color: #6f4e37;
+    color: #ffffff;
+}
+
+tr:nth-child(even) {
+    background-color: #f7ecdc;
+}
+
+body.wide {
+    max-width: 1000px;
+}
