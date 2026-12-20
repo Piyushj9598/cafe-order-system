@@ -18,6 +18,8 @@ A simple cafe ordering web app built with **PHP and MySQL**. Customers fill in a
 - Orders saved in a MySQL database using **prepared statements** (protects against SQL injection)
 - Output escaped with `htmlspecialchars()` (protects against XSS)
 - Orders page that lists all saved orders, newest first
+- Style the pages with CSS
+- Show orders in a table
 
 ## Technologies
 - HTML
@@ -65,8 +67,6 @@ CREATE TABLE orders (
 - Using Git and GitHub to save and share a project
 
 ## Planned improvements
-- Style the pages with CSS
-- Show orders in a table
 - Add a staff login and a delete option
 - Stronger server-side validation
 
